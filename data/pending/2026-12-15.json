@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "words": [],
+  "pipeline": {
+    "enricher": "openrouter",
+    "judge": "openrouter",
+    "generated_at": "2026-12-15T15:10:44.734Z",
+    "judgments": {},
+    "errors": [
+      {
+        "id": "-",
+        "surface": "いってらっしゃい",
+        "reading": "いってらっしゃい",
+        "gloss": "路上小心",
+        "pos": "表現",
+        "level": "N5",
+        "freq_rank": 401,
+        "kind": "http",
+        "detail": "API 錯誤（status 502，已重試 3 次）：{\"error\":{\"message\":\"Provider returned error\",\"code\":502,\"metadata\":{\"raw\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Request rejected due to terms of use violation. Your account has been flagged for suspicious activity. Please check the email associated with your account for more de",
+        "stage": "enrich"
+      }
+    ],
+    "attempts": {},
+    "skipped": []
+  }
+}
